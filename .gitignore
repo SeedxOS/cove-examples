@@ -1,0 +1,23 @@
+# Bundled courses and large exercise suites stay untracked so Git status stays fast
+# and nested git-katas repositories never interfere with Examples.
+bash-exercises/
+command-line-murders/
+cove-sdk-packages/
+git-katas/
+javascript-javascripting/
+nodejs-learnyounode/
+php-koans/
+python-tour/
+sql-murder-mystery/
+typescript-type-challenges/
+
+# Runtime & editor artifacts
+.DS_Store
+.cove-git/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+node_modules/
+*.sqlite-journal
+*.log

@@ -1,0 +1,16 @@
+# A YAML file. Cove checks YAML syntax and shows the outline in the Outline view.
+# Try breaking the indentation below to see an error appear.
+app:
+  name: Cove
+  version: 1.0
+languages:
+  - name: Python
+    run: python3 hello.py
+  - name: JavaScript
+    run: node hello.js
+  - name: TypeScript
+    run: node greet.ts
+  - name: Shell
+    run: bash hello.sh
+  - name: PHP
+    run: php hello.php
