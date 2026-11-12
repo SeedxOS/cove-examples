@@ -1,0 +1,19 @@
+date,region,product,plan,units,revenue_usd,status
+2026-10-01,North America,Cove iPad,Yearly,42,839.58,paid
+2026-10-01,Europe,Cove iPad,Lifetime,15,599.85,paid
+2026-10-02,Asia Pacific,Cove iPhone,Monthly,68,203.32,paid
+2026-10-02,North America,Cove iPad,Monthly,31,92.69,trial
+2026-10-03,Europe,Cove iPhone,Yearly,27,539.73,paid
+2026-10-03,Asia Pacific,Cove iPad,Lifetime,19,759.81,paid
+2026-10-04,North America,Cove iPhone,Yearly,54,1079.46,paid
+2026-10-04,Latin America,Cove iPad,Monthly,22,65.78,paid
+2026-10-05,Europe,Cove iPad,Yearly,38,759.62,paid
+2026-10-05,Asia Pacific,Cove iPhone,Yearly,47,939.53,paid
+2026-10-06,North America,Cove iPad,Lifetime,24,959.76,paid
+2026-10-06,Europe,Cove iPhone,Monthly,29,86.71,trial
+2026-10-07,Asia Pacific,Cove iPad,Yearly,51,1019.49,paid
+2026-10-07,Latin America,Cove iPhone,Yearly,16,319.84,paid
+2026-10-08,North America,Cove iPad,Yearly,63,1259.37,paid
+2026-10-08,Europe,Cove iPad,Lifetime,18,719.82,paid
+2026-10-09,Asia Pacific,Cove iPhone,Monthly,44,131.56,paid
+2026-10-09,North America,Cove iPhone,Lifetime,12,479.88,paid

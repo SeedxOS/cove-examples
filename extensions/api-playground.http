@@ -1,0 +1,19 @@
+# REST Client Playground
+# Tap "Send Request" above any block to run it right inside Cove.
+
+### 1. Local server (offline)
+# Start `python3 server.py` in the parent Examples folder first, then tap Send Request.
+GET http://127.0.0.1:8000/
+
+### 2. Public GET request (requires internet)
+GET https://httpbin.org/get?editor=cove
+Accept: application/json
+
+### 3. Public POST JSON request (requires internet)
+POST https://httpbin.org/post
+Content-Type: application/json
+
+{
+  "app": "Cove",
+  "features": ["Python", "Node.js", "Linux", "REST Client", "Excalidraw"]
+}

@@ -1,0 +1,364 @@
+date,item,quantity,unit_price
+2026-09-01,Sourdough loaf,4,6.50
+2026-09-01,Coffee,1,3.00
+2026-09-01,Croissant,1,3.20
+2026-09-01,Cinnamon roll,1,3.80
+2026-09-02,Croissant,1,3.20
+2026-09-02,Baguette,4,2.90
+2026-09-02,Croissant,2,3.20
+2026-09-03,Lemon tart,4,4.60
+2026-09-03,Croissant,1,3.20
+2026-09-04,Coffee,6,3.00
+2026-09-04,Lemon tart,1,4.60
+2026-09-04,Lemon tart,4,4.60
+2026-09-05,Sourdough loaf,1,6.50
+2026-09-05,Lemon tart,2,4.60
+2026-09-05,Cinnamon roll,4,3.80
+2026-09-05,Sourdough loaf,1,6.50
+2026-09-06,Lemon tart,2,4.60
+2026-09-06,Croissant,2,3.20
+2026-09-06,Cinnamon roll,1,3.80
+2026-09-06,Lemon tart,1,4.60
+2026-09-06,Lemon tart,1,4.60
+2026-09-06,Lemon tart,2,4.60
+2026-09-07,Coffee,5,3.00
+2026-09-07,Baguette,3,2.90
+2026-09-07,Baguette,4,2.90
+2026-09-07,Cinnamon roll,3,3.80
+2026-09-07,Sourdough loaf,2,6.50
+2026-09-08,Croissant,3,3.20
+2026-09-08,Lemon tart,4,4.60
+2026-09-08,Cinnamon roll,4,3.80
+2026-09-09,Lemon tart,1,4.60
+2026-09-09,Croissant,4,3.20
+2026-09-09,Sourdough loaf,3,6.50
+2026-09-09,Sourdough loaf,4,6.50
+2026-09-10,Croissant,1,3.20
+2026-09-10,Lemon tart,3,4.60
+2026-09-10,Cinnamon roll,3,3.80
+2026-09-10,Lemon tart,4,4.60
+2026-09-10,Lemon tart,4,4.60
+2026-09-11,Croissant,3,3.20
+2026-09-11,Baguette,1,2.90
+2026-09-12,Coffee,6,3.00
+2026-09-12,Cinnamon roll,4,3.80
+2026-09-12,Cinnamon roll,4,3.80
+2026-09-12,Coffee,3,3.00
+2026-09-13,Baguette,3,2.90
+2026-09-13,Sourdough loaf,1,6.50
+2026-09-13,Baguette,1,2.90
+2026-09-13,Sourdough loaf,3,6.50
+2026-09-14,Coffee,2,3.00
+2026-09-14,Baguette,4,2.90
+2026-09-14,Baguette,1,2.90
+2026-09-15,Baguette,4,2.90
+2026-09-15,Lemon tart,3,4.60
+2026-09-15,Sourdough loaf,4,6.50
+2026-09-16,Coffee,4,3.00
+2026-09-16,Cinnamon roll,4,3.80
+2026-09-16,Sourdough loaf,2,6.50
+2026-09-16,Croissant,2,3.20
+2026-09-17,Sourdough loaf,2,6.50
+2026-09-17,Croissant,4,3.20
+2026-09-17,Lemon tart,2,4.60
+2026-09-18,Cinnamon roll,1,3.80
+2026-09-18,Sourdough loaf,4,6.50
+2026-09-18,Lemon tart,3,4.60
+2026-09-18,Lemon tart,3,4.60
+2026-09-19,Coffee,5,3.00
+2026-09-19,Lemon tart,1,4.60
+2026-09-19,Baguette,4,2.90
+2026-09-19,Baguette,4,2.90
+2026-09-19,Baguette,1,2.90
+2026-09-20,Coffee,4,3.00
+2026-09-20,Croissant,2,3.20
+2026-09-20,Croissant,2,3.20
+2026-09-20,Baguette,2,2.90
+2026-09-20,Croissant,3,3.20
+2026-09-20,Lemon tart,1,4.60
+2026-09-20,Croissant,1,3.20
+2026-09-21,Lemon tart,1,4.60
+2026-09-21,Cinnamon roll,1,3.80
+2026-09-21,Croissant,2,3.20
+2026-09-22,Sourdough loaf,3,6.50
+2026-09-22,Cinnamon roll,3,3.80
+2026-09-22,Baguette,1,2.90
+2026-09-22,Croissant,4,3.20
+2026-09-22,Baguette,4,2.90
+2026-09-23,Cinnamon roll,1,3.80
+2026-09-23,Sourdough loaf,1,6.50
+2026-09-23,Coffee,3,3.00
+2026-09-23,Coffee,3,3.00
+2026-09-23,Baguette,2,2.90
+2026-09-24,Sourdough loaf,3,6.50
+2026-09-24,Sourdough loaf,1,6.50
+2026-09-25,Coffee,1,3.00
+2026-09-25,Coffee,3,3.00
+2026-09-25,Lemon tart,3,4.60
+2026-09-25,Sourdough loaf,3,6.50
+2026-09-26,Lemon tart,3,4.60
+2026-09-26,Coffee,2,3.00
+2026-09-26,Lemon tart,2,4.60
+2026-09-26,Sourdough loaf,4,6.50
+2026-09-26,Coffee,2,3.00
+2026-09-27,Lemon tart,4,4.60
+2026-09-27,Cinnamon roll,1,3.80
+2026-09-27,Croissant,3,3.20
+2026-09-27,Baguette,3,2.90
+2026-09-27,Sourdough loaf,3,6.50
+2026-09-28,Coffee,3,3.00
+2026-09-28,Cinnamon roll,1,3.80
+2026-09-28,Sourdough loaf,1,6.50
+2026-09-28,Sourdough loaf,4,6.50
+2026-09-28,Sourdough loaf,3,6.50
+2026-09-29,Baguette,1,2.90
+2026-09-29,Baguette,3,2.90
+2026-09-29,Coffee,1,3.00
+2026-09-30,Baguette,2,2.90
+2026-09-30,Baguette,2,2.90
+2026-10-01,Coffee,3,3.00
+2026-10-01,Croissant,4,3.20
+2026-10-01,Baguette,4,2.90
+2026-10-01,Coffee,1,3.00
+2026-10-01,Coffee,2,3.00
+2026-10-02,Sourdough loaf,1,6.50
+2026-10-02,Sourdough loaf,4,6.50
+2026-10-02,Coffee,2,3.00
+2026-10-03,Coffee,3,3.00
+2026-10-03,Sourdough loaf,2,6.50
+2026-10-03,Croissant,1,3.20
+2026-10-03,Coffee,6,3.00
+2026-10-03,Croissant,2,3.20
+2026-10-03,Baguette,2,2.90
+2026-10-03,Sourdough loaf,1,6.50
+2026-10-04,Sourdough loaf,3,6.50
+2026-10-04,Lemon tart,2,4.60
+2026-10-04,Lemon tart,3,4.60
+2026-10-04,Cinnamon roll,4,3.80
+2026-10-04,Sourdough loaf,1,6.50
+2026-10-04,Coffee,3,3.00
+2026-10-05,Coffee,5,3.00
+2026-10-05,Lemon tart,4,4.60
+2026-10-05,Lemon tart,2,4.60
+2026-10-05,Lemon tart,2,4.60
+2026-10-05,Lemon tart,1,4.60
+2026-10-06,Sourdough loaf,1,6.50
+2026-10-06,Sourdough loaf,2,6.50
+2026-10-06,Sourdough loaf,4,6.50
+2026-10-06,Lemon tart,1,4.60
+2026-10-06,Lemon tart,1,4.60
+2026-10-07,Coffee,5,3.00
+2026-10-07,Lemon tart,4,4.60
+2026-10-07,Croissant,1,3.20
+2026-10-07,Sourdough loaf,2,6.50
+2026-10-08,Croissant,1,3.20
+2026-10-08,Lemon tart,4,4.60
+2026-10-08,Lemon tart,1,4.60
+2026-10-08,Croissant,4,3.20
+2026-10-09,Lemon tart,2,4.60
+2026-10-09,Coffee,3,3.00
+2026-10-09,Baguette,4,2.90
+2026-10-09,Lemon tart,2,4.60
+2026-10-10,Lemon tart,2,4.60
+2026-10-10,Baguette,2,2.90
+2026-10-10,Baguette,1,2.90
+2026-10-10,Baguette,4,2.90
+2026-10-10,Cinnamon roll,1,3.80
+2026-10-10,Coffee,2,3.00
+2026-10-11,Croissant,2,3.20
+2026-10-11,Coffee,3,3.00
+2026-10-11,Croissant,2,3.20
+2026-10-11,Coffee,6,3.00
+2026-10-11,Coffee,3,3.00
+2026-10-11,Sourdough loaf,3,6.50
+2026-10-11,Sourdough loaf,4,6.50
+2026-10-12,Coffee,1,3.00
+2026-10-12,Baguette,4,2.90
+2026-10-12,Sourdough loaf,2,6.50
+2026-10-13,Coffee,4,3.00
+2026-10-13,Lemon tart,4,4.60
+2026-10-13,Cinnamon roll,4,3.80
+2026-10-14,Cinnamon roll,3,3.80
+2026-10-14,Croissant,3,3.20
+2026-10-14,Croissant,3,3.20
+2026-10-15,Baguette,1,2.90
+2026-10-15,Baguette,3,2.90
+2026-10-15,Lemon tart,3,4.60
+2026-10-15,Lemon tart,1,4.60
+2026-10-15,Croissant,2,3.20
+2026-10-16,Croissant,3,3.20
+2026-10-16,Cinnamon roll,1,3.80
+2026-10-17,Cinnamon roll,2,3.80
+2026-10-17,Baguette,3,2.90
+2026-10-17,Baguette,2,2.90
+2026-10-17,Lemon tart,4,4.60
+2026-10-17,Coffee,3,3.00
+2026-10-18,Cinnamon roll,1,3.80
+2026-10-18,Coffee,2,3.00
+2026-10-18,Baguette,1,2.90
+2026-10-18,Cinnamon roll,1,3.80
+2026-10-19,Cinnamon roll,1,3.80
+2026-10-19,Lemon tart,2,4.60
+2026-10-20,Cinnamon roll,1,3.80
+2026-10-20,Baguette,1,2.90
+2026-10-21,Lemon tart,4,4.60
+2026-10-21,Cinnamon roll,2,3.80
+2026-10-21,Croissant,2,3.20
+2026-10-21,Croissant,2,3.20
+2026-10-22,Croissant,2,3.20
+2026-10-22,Sourdough loaf,3,6.50
+2026-10-22,Coffee,3,3.00
+2026-10-22,Lemon tart,2,4.60
+2026-10-23,Baguette,2,2.90
+2026-10-23,Cinnamon roll,3,3.80
+2026-10-23,Croissant,3,3.20
+2026-10-23,Croissant,1,3.20
+2026-10-24,Coffee,5,3.00
+2026-10-24,Lemon tart,2,4.60
+2026-10-24,Lemon tart,4,4.60
+2026-10-24,Sourdough loaf,4,6.50
+2026-10-25,Coffee,6,3.00
+2026-10-25,Baguette,4,2.90
+2026-10-25,Lemon tart,4,4.60
+2026-10-25,Lemon tart,3,4.60
+2026-10-26,Sourdough loaf,3,6.50
+2026-10-26,Sourdough loaf,2,6.50
+2026-10-26,Baguette,3,2.90
+2026-10-27,Sourdough loaf,1,6.50
+2026-10-27,Croissant,3,3.20
+2026-10-28,Sourdough loaf,1,6.50
+2026-10-28,Croissant,4,3.20
+2026-10-28,Lemon tart,3,4.60
+2026-10-28,Lemon tart,2,4.60
+2026-10-28,Coffee,3,3.00
+2026-10-29,Baguette,2,2.90
+2026-10-29,Sourdough loaf,3,6.50
+2026-10-30,Croissant,3,3.20
+2026-10-30,Cinnamon roll,3,3.80
+2026-10-30,Lemon tart,3,4.60
+2026-10-30,Sourdough loaf,1,6.50
+2026-10-30,Cinnamon roll,2,3.80
+2026-10-31,Sourdough loaf,1,6.50
+2026-10-31,Cinnamon roll,4,3.80
+2026-10-31,Croissant,4,3.20
+2026-10-31,Cinnamon roll,2,3.80
+2026-10-31,Sourdough loaf,1,6.50
+2026-10-31,Croissant,3,3.20
+2026-11-01,Sourdough loaf,4,6.50
+2026-11-01,Lemon tart,1,4.60
+2026-11-01,Baguette,1,2.90
+2026-11-01,Cinnamon roll,3,3.80
+2026-11-02,Croissant,2,3.20
+2026-11-02,Coffee,6,3.00
+2026-11-02,Lemon tart,4,4.60
+2026-11-03,Coffee,4,3.00
+2026-11-03,Sourdough loaf,3,6.50
+2026-11-03,Coffee,5,3.00
+2026-11-03,Coffee,2,3.00
+2026-11-04,Coffee,5,3.00
+2026-11-04,Coffee,4,3.00
+2026-11-05,Lemon tart,1,4.60
+2026-11-05,Coffee,5,3.00
+2026-11-05,Coffee,6,3.00
+2026-11-06,Croissant,1,3.20
+2026-11-06,Croissant,2,3.20
+2026-11-06,Coffee,3,3.00
+2026-11-07,Baguette,4,2.90
+2026-11-07,Lemon tart,1,4.60
+2026-11-07,Coffee,1,3.00
+2026-11-07,Coffee,5,3.00
+2026-11-08,Baguette,3,2.90
+2026-11-08,Croissant,4,3.20
+2026-11-08,Croissant,1,3.20
+2026-11-08,Coffee,5,3.00
+2026-11-08,Croissant,4,3.20
+2026-11-09,Croissant,3,3.20
+2026-11-09,Sourdough loaf,2,6.50
+2026-11-09,Sourdough loaf,4,6.50
+2026-11-09,Baguette,4,2.90
+2026-11-10,Baguette,3,2.90
+2026-11-10,Croissant,2,3.20
+2026-11-11,Lemon tart,2,4.60
+2026-11-11,Cinnamon roll,3,3.80
+2026-11-12,Lemon tart,2,4.60
+2026-11-12,Croissant,4,3.20
+2026-11-12,Croissant,4,3.20
+2026-11-12,Cinnamon roll,1,3.80
+2026-11-13,Coffee,4,3.00
+2026-11-13,Cinnamon roll,3,3.80
+2026-11-13,Baguette,4,2.90
+2026-11-14,Croissant,2,3.20
+2026-11-14,Cinnamon roll,1,3.80
+2026-11-14,Baguette,1,2.90
+2026-11-14,Cinnamon roll,4,3.80
+2026-11-14,Croissant,4,3.20
+2026-11-14,Cinnamon roll,4,3.80
+2026-11-14,Sourdough loaf,2,6.50
+2026-11-15,Lemon tart,1,4.60
+2026-11-15,Sourdough loaf,3,6.50
+2026-11-15,Cinnamon roll,2,3.80
+2026-11-15,Lemon tart,3,4.60
+2026-11-16,Coffee,3,3.00
+2026-11-16,Sourdough loaf,4,6.50
+2026-11-17,Baguette,1,2.90
+2026-11-17,Sourdough loaf,1,6.50
+2026-11-17,Baguette,4,2.90
+2026-11-17,Baguette,3,2.90
+2026-11-17,Coffee,2,3.00
+2026-11-18,Cinnamon roll,4,3.80
+2026-11-18,Cinnamon roll,1,3.80
+2026-11-18,Cinnamon roll,1,3.80
+2026-11-18,Cinnamon roll,3,3.80
+2026-11-18,Baguette,1,2.90
+2026-11-19,Coffee,1,3.00
+2026-11-19,Coffee,3,3.00
+2026-11-19,Cinnamon roll,3,3.80
+2026-11-20,Baguette,4,2.90
+2026-11-20,Lemon tart,1,4.60
+2026-11-21,Baguette,3,2.90
+2026-11-21,Croissant,3,3.20
+2026-11-21,Croissant,1,3.20
+2026-11-21,Coffee,3,3.00
+2026-11-21,Coffee,2,3.00
+2026-11-21,Sourdough loaf,3,6.50
+2026-11-22,Lemon tart,3,4.60
+2026-11-22,Sourdough loaf,3,6.50
+2026-11-22,Baguette,1,2.90
+2026-11-22,Coffee,4,3.00
+2026-11-22,Lemon tart,2,4.60
+2026-11-22,Coffee,1,3.00
+2026-11-22,Croissant,4,3.20
+2026-11-23,Lemon tart,2,4.60
+2026-11-23,Coffee,3,3.00
+2026-11-23,Baguette,1,2.90
+2026-11-23,Lemon tart,2,4.60
+2026-11-23,Sourdough loaf,4,6.50
+2026-11-24,Cinnamon roll,3,3.80
+2026-11-24,Cinnamon roll,3,3.80
+2026-11-24,Coffee,6,3.00
+2026-11-24,Coffee,3,3.00
+2026-11-24,Baguette,2,2.90
+2026-11-25,Baguette,4,2.90
+2026-11-25,Croissant,2,3.20
+2026-11-25,Coffee,2,3.00
+2026-11-25,Croissant,2,3.20
+2026-11-26,Lemon tart,2,4.60
+2026-11-26,Baguette,3,2.90
+2026-11-26,Baguette,4,2.90
+2026-11-26,Sourdough loaf,2,6.50
+2026-11-26,Sourdough loaf,1,6.50
+2026-11-27,Cinnamon roll,1,3.80
+2026-11-27,Cinnamon roll,2,3.80
+2026-11-27,Cinnamon roll,3,3.80
+2026-11-28,Croissant,4,3.20
+2026-11-28,Baguette,4,2.90
+2026-11-28,Coffee,5,3.00
+2026-11-28,Sourdough loaf,4,6.50
+2026-11-28,Cinnamon roll,3,3.80
+2026-11-29,Baguette,3,2.90
+2026-11-29,Lemon tart,3,4.60
+2026-11-29,Sourdough loaf,2,6.50
+2026-11-29,Croissant,3,3.20
+2026-11-30,Baguette,4,2.90
+2026-11-30,Coffee,4,3.00
+2026-11-30,Baguette,3,2.90
