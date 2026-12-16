@@ -18,3 +18,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Tip: pass a name as the first argument, e.g. `python3 hello.py Cove`
+import sys
+if len(sys.argv) > 1:
+    print(f"Hello, {sys.argv[1]}!")
